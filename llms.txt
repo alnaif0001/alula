@@ -5,7 +5,7 @@
 - الإعداد: نايف الدريويش (Naif Alduraywish)
 - اللغة: العربية
 - دليل مستقل، لا يمثّل أي جهة رسمية
-- آخر مراجعة: 2026-12-29
+- آخر مراجعة: 2026-12-30
 - بيانات الأماكن بصيغة JSON: https://alula.naifalduraywish.com/places.json
 - عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
 
@@ -18,7 +18,7 @@
 - [كيف توصل العلا](https://alula.naifalduraywish.com/getting-there.html): المدينة وتبوك أقرب بابين، والمطار نصف ساعة.
 - [العلا مع الأطفال](https://alula.naifalduraywish.com/kids.html): مشاوير قصيرة، وفي كل محطة شيء يدورونه.
 - [وين تاكل في العلا](https://alula.naifalduraywish.com/restaurants.html): الشعبي خارج البلدة، والعشاء الطويل داخلها.
-- [كافيهات العلا والفطور](https://alula.naifalduraywish.com/cafes.html): الصبح خياراته قليلة، وبعد 4 العصر تفتح كلها.
+- [كافيهات العلا والفطور](https://alula.naifalduraywish.com/cafes.html): الصبح للفول والتميس، وبعد 4 العصر تفتح مقاهي البلدة.
 - [أكلات العلا](https://alula.naifalduraywish.com/alula-food.html): قمح وسمن في البرد، وتمر وبرتقال من الواحة.
 - [وش تشتري من العلا](https://alula.naifalduraywish.com/gifts.html): تنأكل، أو تنلبس، أو تنشم. وكلها من هنا.
 - [مدائن صالح: ثمود أم الأنباط؟](https://alula.naifalduraywish.com/madain-saleh.html): اسمان للمكان، وزمنان مختلفان.
@@ -42,7 +42,7 @@
 - [أسئلة عن العلا](https://alula.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
 - [معالم العلا](https://alula.naifalduraywish.com/landmarks.html): 24 مكانًا بمواقعها
 - [الصخر والواحة والليل](https://alula.naifalduraywish.com/nature.html): الحجر والحرة والمحميات والنجوم
-- [وين تاكل وتتقهوى](https://alula.naifalduraywish.com/eat.html): 43 مكانًا للأكل والقهوة
+- [وين تاكل وتتقهوى](https://alula.naifalduraywish.com/eat.html): 54 مكانًا للأكل والقهوة
 - [السفرة](https://alula.naifalduraywish.com/food.html): 17 صنفًا بمواسمها
 - [الديرة وأهلها](https://alula.naifalduraywish.com/people.html): صنعة وعادة وكلمة
 - [الحكاية](https://alula.naifalduraywish.com/story.html): 25 محطة من تاريخ العلا
