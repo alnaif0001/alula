@@ -1,0 +1,82 @@
+/* العلا: dusk. Pink sand ground, sandstone red, indigo night. Letters from early Kufic; the crow-steps are the crown of the tombs at al-Hijr */
+@font-face{font-family:Reem;src:url(../fonts/reem-kufi-arabic-700-normal.woff2) format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:Reem;src:url(../fonts/reem-kufi-latin-700-normal.woff2) format('woff2');font-weight:700;unicode-range:U+0000-00FF;font-display:swap}
+@font-face{font-family:Ona;src:url(../fonts/noto-sans-old-north-arabian-old-north-arabian-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Nab;src:url(../fonts/noto-sans-nabataean-nabataean-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Osa;src:url(../fonts/noto-sans-old-south-arabian-old-south-arabian-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Ara;src:url(../fonts/noto-sans-imperial-aramaic-imperial-aramaic-400-normal.woff2) format('woff2');font-display:swap}
+:root{--disp:Reem,Plex,system-ui,sans-serif;--dw:700;
+--bg:#f7d8bf;--bg2:#efbf9d;--card:#fff3e8;--ink:#2b1029;--line:#dba27f;
+--deep:#1c1740;--deep2:#8c321a;--on:#ffeedd;--soft:#ffb57e;--softbg:#ffd9b0;
+--hot:#c23c12;--hotd:#972b0c;--acc:#0f7d86;
+--sh1:rgba(28,23,64,.62);--sh2:rgba(28,23,64,.92);
+--rb:0px;--rc:0px;--rs:0px;--dot:0;
+--pat-soft:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='180'%3E%3Cg fill='%23ffeedd'%3E%3Ccircle cx='18' cy='24' r='1.1' opacity='.7'/%3E%3Ccircle cx='74' cy='92' r='.8' opacity='.5'/%3E%3Ccircle cx='131' cy='31' r='1.4' opacity='.8'/%3E%3Ccircle cx='196' cy='70' r='.9' opacity='.6'/%3E%3Ccircle cx='160' cy='140' r='1.1' opacity='.55'/%3E%3Ccircle cx='44' cy='152' r='1.3' opacity='.7'/%3E%3Ccircle cx='104' cy='166' r='.7' opacity='.5'/%3E%3C/g%3E%3C/svg%3E");
+--strata:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='190'%3E%3Crect width='320' height='190' fill='%23b8431d'/%3E%3Cg fill='none' stroke-linecap='round'%3E%3Cpath d='M0 26C60 18 110 38 170 28S270 20 320 26' stroke='%23d8693c' stroke-width='9'/%3E%3Cpath d='M0 62C50 72 120 54 180 64S280 70 320 62' stroke='%239a3414' stroke-width='6'/%3E%3Cpath d='M0 96C80 86 140 106 200 94S290 92 320 96' stroke='%23cc5a2e' stroke-width='14'/%3E%3Cpath d='M0 132C70 142 130 122 210 134S290 136 320 132' stroke='%238c2d10' stroke-width='5'/%3E%3Cpath d='M0 164C60 156 150 174 220 162S300 160 320 164' stroke='%23d8693c' stroke-width='10'/%3E%3C/g%3E%3C/svg%3E");
+--merl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='50'%3E%3Cpath d='M0 50V41H12V31H24V21H36V11H48V0H72V11H84V21H96V31H108V41H120V50Z' fill='%23f7d8bf'/%3E%3C/svg%3E");
+--stair:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V80H20V60H40V40H60V20H80V0H100V100Z' fill='%231c1740'/%3E%3C/svg%3E")}
+body{background:var(--bg)}
+.deep,.foot,.tq{background-image:var(--pat-soft)}
+.deep .kk{color:var(--soft)}
+/* every page opens under a row of stepped merlons, as over the small tombs */
+.edge::before{content:"";position:absolute;inset:auto 0 100%;height:clamp(26px,3.6vw,50px);margin-bottom:-1px;background:var(--merl) center bottom/auto 100% repeat-x;z-index:1}
+/* hero: the top of a tomb. The word stands between two stairs, the day turns behind it */
+.hero{display:flex;flex-direction:column;justify-content:flex-end}
+.hero .sl{inset:0 0 250px}.hero::before{content:"";position:absolute;inset:0 0 250px;z-index:-1;background:linear-gradient(180deg,rgba(28,23,64,.6),rgba(28,23,64,0) 34%,rgba(28,23,64,.12) 58%,rgba(28,23,64,.72))}
+.hero .hin{width:100%;max-width:none;padding:0}
+.hero h1{position:relative;text-align:center;font-size:min(34vw,50svh);line-height:1;margin:0 0 -.17em;color:var(--on);z-index:2;pointer-events:none}
+.hero h1::before,.hero h1::after{content:"";position:absolute;z-index:-1;bottom:.16em;width:max(24vw,96px);height:.78em;background:var(--stair) center/100% 100% no-repeat}
+.hero h1::before{right:0}.hero h1::after{left:0;transform:scaleX(-1)}
+.hero .hs{position:relative;z-index:1;background:var(--deep) var(--pat-soft);padding:clamp(56px,7vw,104px) var(--pad) 40px;display:grid;gap:14px 60px;justify-items:start;align-items:end}
+.hero .say{margin:0}.hero .cap{grid-column:1/-1}
+.dial{position:relative;width:min(100%,340px);height:150px;display:block;justify-self:center}
+.dial::after{content:"";position:absolute;inset:auto 0 26px;height:3px;background:rgba(255,238,221,.35)}
+.dial button{position:absolute;width:64px;height:48px;display:grid;place-items:center;margin:0 -32px -24px 0}
+.dial button::before{display:none}
+.dial i{font-style:normal;font-weight:700;font-size:15px;color:var(--on);opacity:.8}.dial [aria-current] i{color:var(--soft);opacity:1;font-size:18px}
+.dial button:nth-of-type(1){right:8%;bottom:50px}.dial button:nth-of-type(2){right:25%;bottom:104px}.dial button:nth-of-type(3){right:50%;bottom:124px}.dial button:nth-of-type(4){right:75%;bottom:104px}.dial button:nth-of-type(5){right:92%;bottom:50px}
+.gn{position:absolute;right:50%;bottom:27px;width:6px;height:72px;margin-right:-3px;background:var(--soft);transform-origin:50% 100%;transform:rotate(0);transition:transform 1.1s var(--ease);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.dial:has(button:nth-of-type(1)[aria-current]) .gn{transform:rotate(74deg)}.dial:has(button:nth-of-type(2)[aria-current]) .gn{transform:rotate(44deg)}.dial:has(button:nth-of-type(4)[aria-current]) .gn{transform:rotate(-44deg)}.dial:has(button:nth-of-type(5)[aria-current]) .gn{transform:rotate(-74deg)}
+@media(min-width:860px){.hero .hs{grid-template-columns:minmax(0,1fr) auto 340px}.hero h1{font-size:min(25vw,52svh)}}
+.first{padding-top:clamp(40px,5vw,70px);padding-bottom:20px}.mapsec{padding-top:60px}
+.pt::before{border-radius:0;justify-self:center;transform:rotate(45deg)}.pt[aria-pressed=true]::before{transform:rotate(45deg) scale(1.5)}
+.pt[data-k=oldtown]::before{width:22px;height:22px;background:#fff}
+.rmap .pt.q span{display:none}
+/* landmarks: a facade whose crown is cut into the rock */
+.lm .win{aspect-ratio:4/5;clip-path:polygon(0 0,9% 0,9% 4%,18% 4%,18% 8%,27% 8%,27% 12%,36% 12%,36% 16%,64% 16%,64% 12%,73% 12%,73% 8%,82% 8%,82% 4%,91% 4%,91% 0,100% 0,100% 100%,0 100%);transition:clip-path .5s var(--ease)}
+.lm:hover .win,.lm:focus-visible .win{clip-path:polygon(0 0,9% 0,9% 0,18% 0,18% 0,27% 0,27% 0,36% 0,36% 0,64% 0,64% 0,73% 0,73% 0,82% 0,82% 0,91% 0,91% 0,100% 0,100% 100%,0 100%)}
+.lm .ty,.im.ty,.mcardx .im.ty{background:var(--strata) center/320px 190px;text-shadow:0 0 12px #8c2d10,0 0 12px #8c2d10,0 0 4px #8c2d10}
+/* secrets: the rock is carved from the top down, in steps */
+.sc{background:var(--card)}
+.sc .fr{background:var(--strata) center/320px 190px;clip-path:inset(0);transition:clip-path .9s steps(7,end)}
+.sc:nth-child(3n) .fr{background-position:60px 70px}.sc:nth-child(4n+1) .fr{background-position:150px 20px}
+.sc[aria-expanded=true] .fr{opacity:1;clip-path:inset(100% 0 0 0)}
+.sc .fr b{color:#fff;text-shadow:0 2px 0 #7a230b,0 0 18px #8c2d10,0 0 8px #8c2d10}
+.sc:hover .fr b{color:var(--softbg)}
+.sc .bk{transition:none}
+.sc .bk span{overflow-wrap:anywhere}
+/* write your name */
+.carve{background:var(--bg2)}
+.cv{display:grid;gap:26px}@media(min-width:900px){.cv{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:stretch}}
+.cvf{display:grid;gap:14px;align-content:center;justify-items:start}.cvf label{font:var(--dw) 22px/1.3 var(--disp)}
+.cvf input{width:100%;min-height:62px;font:var(--dw) 30px/1.3 var(--disp);padding:6px 18px;border:3px solid var(--ink);background:var(--card);color:var(--ink);border-radius:0}.cvf .o{display:flex;gap:8px}
+.slab{min-height:300px;display:grid;place-content:center;justify-items:center;gap:12px;padding:34px 18px;background:var(--strata) center/480px 285px;text-align:center;overflow:hidden;clip-path:polygon(0 9%,4% 9%,4% 4.5%,8% 4.5%,8% 0,92% 0,92% 4.5%,96% 4.5%,96% 9%,100% 9%,100% 100%,0 100%);container-type:inline-size}
+.slab span{font-size:min(calc(125cqi / var(--n,4)),150px);line-height:1.25;color:#5a1806;text-shadow:0 2px 0 #f0935f,0 -1px 0 #3d0f03;white-space:nowrap}
+.slab small{font:var(--dw) 22px/1.4 var(--disp);color:#fff;text-shadow:0 0 8px #8c2d10,0 0 8px #8c2d10}
+.ona,.slab.ona span{font-family:Ona,serif}.nab,.slab.nab span{font-family:Nab,serif}.osa{font-family:Osa,serif}.ara{font-family:Ara,serif}.lat{font-family:Plex,serif}.arb{font-family:var(--disp)}
+.slab small{font-family:var(--disp)}
+.abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px}.abc span{display:grid;justify-items:center;padding:8px 0 4px;background:var(--card)}.abc i{font-style:normal;font-size:30px;line-height:1.3}.abc small{font-size:15px}
+.smp{display:block;font-weight:400;font-size:clamp(40px,5vw,60px);line-height:1.3;color:var(--hotd)}.smp.lat,.smp.arb{font-size:clamp(30px,4vw,44px);font-weight:700;text-align:right}
+/* what the inscriptions say */
+#readings .rows h3{color:var(--soft);line-height:1.6}#readings .yrs small{color:var(--on);opacity:.8}
+.wild{display:grid;gap:14px}@media(min-width:720px){.wild{grid-template-columns:1.3fr 1fr 1fr}}.wild img{width:100%;height:clamp(230px,28vw,340px);object-fit:cover}
+.fc,.eat{background:var(--card)}
+.ev{border-inline-start:0;border-top:0}
+.ph h1{color:var(--on)}
+.tn::after{background:var(--on)}
+.film img{border-radius:0}
+@media(max-width:859px){.hero .sl,.hero::before{bottom:370px}.hero h1{font-size:min(47vw,38svh)}.hero h1::before,.hero h1::after{height:.62em;width:27vw}.hero .hs{padding-bottom:88px;padding-top:44px;gap:12px}.hero .say{font-size:20px}.dial{height:128px;width:300px}.dial button:nth-of-type(2),.dial button:nth-of-type(4){bottom:90px}.dial button:nth-of-type(3){bottom:108px}.gn{height:58px}.hero .cap{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.sc .fr{transition:none}}
+/* Kufic is for titles; anything read in a sentence stays in Plex */
+.sc .bk b,.eat h3,#readings .rows h3,.fx b,.st b,.sp h3,.ev h3,.fc h3{font-family:var(--body);font-weight:700}.sc .bk b{font-size:clamp(16.5px,1.5vw,20px)}.eat h3,.fc h3{font-size:21px}#readings .rows h3{font-size:clamp(19px,2.2vw,25px)}.fx b{font-size:20px}.ev h3{font-size:clamp(22px,2.6vw,31px)}
+.lm b{font-size:clamp(20px,1.9vw,25px)}

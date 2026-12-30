@@ -1,0 +1,59 @@
+# أشياء لا تعرفها عن العلا
+
+> دليل مستقل عن العلا في السعودية: معالمها بمواقعها وأوقاتها، وأماكن الأكل والقهوة، ومسارات جاهزة، وأجوبة قصيرة عن أسئلة الزوار، وتاريخ المكان.
+
+- الإعداد: نايف الدريويش (Naif Alduraywish)
+- اللغة: العربية
+- دليل مستقل، لا يمثّل أي جهة رسمية
+- آخر مراجعة: 2026-12-29
+- بيانات الأماكن بصيغة JSON: https://alula.naifalduraywish.com/places.json
+- عند الاقتباس اذكر المصدر ورابطه. الصور لأصحابها بالتراخيص المذكورة تحت كل صورة.
+
+## أسئلة وأجوبتها
+- [العلا في يوم واحد أو يومين](https://alula.naifalduraywish.com/one-day-two-days.html): الحِجر الصبح، والبلدة بعد الظهر، والمغرب عند صخرة.
+- [أسعار تذاكر العلا 2026 و2027](https://alula.naifalduraywish.com/tickets.html): كل سعر هنا يبدأ من، وقرأناه في الموقع الرسمي.
+- [العلا بلا تذكرة](https://alula.naifalduraywish.com/free-things.html): تقدر تقضي يومًا كاملًا هنا وما تدفع إلا الأكل.
+- [شتاء طنطورة 2026 و2027](https://alula.naifalduraywish.com/winter-at-tantora.html): موسم اسمه من ساعة شمس، وموعده يحتاج تأكيدًا.
+- [أفضل وقت لزيارة العلا](https://alula.naifalduraywish.com/best-time.html): النهار للمشي، والليل يحتاج جاكيت.
+- [كيف توصل العلا](https://alula.naifalduraywish.com/getting-there.html): المدينة وتبوك أقرب بابين، والمطار نصف ساعة.
+- [العلا مع الأطفال](https://alula.naifalduraywish.com/kids.html): مشاوير قصيرة، وفي كل محطة شيء يدورونه.
+- [وين تاكل في العلا](https://alula.naifalduraywish.com/restaurants.html): الشعبي خارج البلدة، والعشاء الطويل داخلها.
+- [كافيهات العلا والفطور](https://alula.naifalduraywish.com/cafes.html): الصبح خياراته قليلة، وبعد 4 العصر تفتح كلها.
+- [أكلات العلا](https://alula.naifalduraywish.com/alula-food.html): قمح وسمن في البرد، وتمر وبرتقال من الواحة.
+- [وش تشتري من العلا](https://alula.naifalduraywish.com/gifts.html): تنأكل، أو تنلبس، أو تنشم. وكلها من هنا.
+- [مدائن صالح: ثمود أم الأنباط؟](https://alula.naifalduraywish.com/madain-saleh.html): اسمان للمكان، وزمنان مختلفان.
+
+## معالم
+- [الحِجر (مدائن صالح) في العلا](https://alula.naifalduraywish.com/hegra.html): 111 مقبرة منحوتة، وعلى ثلثها تقريبًا عقد مكتوب فوق الباب.
+- [قصر الفريد في العلا](https://alula.naifalduraywish.com/qasr-al-farid.html): أكبر واجهة قائمة في الحِجر، وصاحبها ما كمّلها.
+- [سكة حديد الحجاز في العلا](https://alula.naifalduraywish.com/hejaz-railway.html): محطتان على خط واحد: وحدة صارت فندقًا، والثانية سوق مزارعين.
+- [دادان في العلا](https://alula.naifalduraywish.com/dadan.html): عاصمة الوادي قبل الأنباط بقرون.
+- [جبل عكمة في العلا](https://alula.naifalduraywish.com/jabal-ikmah.html): يسمونه مكتبة، وأغلب المكتوب فيه نذور وأسماء ناس عاديين.
+- [البلدة القديمة في العلا وقلعة موسى بن نصير](https://alula.naifalduraywish.com/old-town.html): 900 بيت من الطين، وغرف معلقة فوق الأزقة.
+- [الطنطورة في العلا](https://alula.naifalduraywish.com/tantora.html): ساعة شمس قبل الساعات، ومنها جاء اسم شتاء طنطورة.
+- [حي الجديدة للفنون وواحة العلا](https://alula.naifalduraywish.com/aljadidah-oasis.html): وقف السيارة مرة واحدة، وامشِ من الجداريات إلى النخل.
+- [جبل الفيل في العلا](https://alula.naifalduraywish.com/elephant-rock.html): جلسة على الرمل ونار، وقدامك صخرة بخرطوم.
+- [مرايا في العلا](https://alula.naifalduraywish.com/maraya.html): مبنى لبس الجبل، وبوابة تسألك عن التأكيد.
+- [مطل حرة عويرض في العلا](https://alula.naifalduraywish.com/harrat-viewpoint.html): العلا كلها مرة وحدة: نخل وبلدة وجبال حمر.
+- [الغراميل وشرعان وقوس قزح في العلا](https://alula.naifalduraywish.com/desert-trips.html): للنجوم مكان، وللحيوان مكان، وللصخر مكان.
+
+## فصول الدليل
+- [الرئيسية](https://alula.naifalduraywish.com/): واجهة الدليل وخريطة الوادي
+- [أسئلة عن العلا](https://alula.naifalduraywish.com/questions.html): كل سؤال وجوابه في سطر
+- [معالم العلا](https://alula.naifalduraywish.com/landmarks.html): 24 مكانًا بمواقعها
+- [الصخر والواحة والليل](https://alula.naifalduraywish.com/nature.html): الحجر والحرة والمحميات والنجوم
+- [وين تاكل وتتقهوى](https://alula.naifalduraywish.com/eat.html): 43 مكانًا للأكل والقهوة
+- [السفرة](https://alula.naifalduraywish.com/food.html): 17 صنفًا بمواسمها
+- [الديرة وأهلها](https://alula.naifalduraywish.com/people.html): صنعة وعادة وكلمة
+- [الحكاية](https://alula.naifalduraywish.com/story.html): 25 محطة من تاريخ العلا
+- [كلام الصخر](https://alula.naifalduraywish.com/history.html): ثمانية خطوط، واكتب اسمك
+- [أشياء لا تعرفها](https://alula.naifalduraywish.com/secrets.html): 25 معلومة بمصادرها
+- [العلا بالأرقام](https://alula.naifalduraywish.com/numbers.html): 12 رقمًا ومصادرها
+- [المسارات](https://alula.naifalduraywish.com/routes.html): خمس جولات جاهزة
+- [الجديد والفعاليات](https://alula.naifalduraywish.com/new.html): وش شغّال ووش جاي
+- [المجتمع](https://alula.naifalduraywish.com/society.html): رواة ومدرسة ونادٍ
+- [صُنع في العلا](https://alula.naifalduraywish.com/products.html): 16 منتجًا ووين تلقاها
+- [قبل ما تجي](https://alula.naifalduraywish.com/before.html): التذاكر والطريق والبرد
+- [رحلتك](https://alula.naifalduraywish.com/trip.html): خطة على مزاجك
+- [الجولة](https://alula.naifalduraywish.com/tour.html): أرض العلا مجسّمة
+- [عن الدليل](https://alula.naifalduraywish.com/about.html): الإعداد والمصادر وحقوق الصور

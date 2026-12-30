@@ -1,0 +1,589 @@
+{
+ "city": "العلا",
+ "updated": "2026-12-29",
+ "source": "https://alula.naifalduraywish.com/",
+ "language": "ar",
+ "places": [
+  {
+   "id": "hegra",
+   "name": "الحِجر",
+   "area": "22 كم شمال مركز العلا",
+   "about": "مقابر عليها عقود ملكية وغرامات ولعنات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D9%90%D8%AC%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/hegra.html",
+   "note": "بجولة محجوزة فقط. مركز الزوار يوميًا من 7 صباحًا إلى 6 مساءً",
+   "geo": [
+    26.79167,
+    37.95278
+   ]
+  },
+  {
+   "id": "farid",
+   "name": "قصر الفريد",
+   "area": "الحِجر، نحو كيلومترين شرق المدخل الجنوبي",
+   "about": "أكبر قبر في الحِجر، وصاحبه لم يكمله",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/qasr-al-farid.html"
+  },
+  {
+   "id": "ithlib",
+   "name": "جبل إثلب والديوان",
+   "area": "شمال شرق الحِجر",
+   "about": "قاعة عزائم من الصخر، وممر محاريبه صغيرة وفارغة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A5%D8%AB%D9%84%D8%A8%20%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/hegra.html",
+   "geo": [
+    26.8057,
+    37.9623
+   ]
+  },
+  {
+   "id": "bint",
+   "name": "قصر البنت",
+   "area": "جبل البنات، الحِجر",
+   "about": "جبل كامل من المقابر، وفيه أكبر مشروع لم يتم",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%A8%D9%86%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/hegra.html"
+  },
+  {
+   "id": "hegra-fort",
+   "name": "قلعة الحِجر ومحطة سكة الحجاز",
+   "area": "شمال الحِجر",
+   "about": "حجاج الجِمال وحجاج القطار توقفوا في المكان نفسه",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AD%D9%90%D8%AC%D8%B1%20%D9%88%D9%85%D8%AD%D8%B7%D8%A9%20%D8%B3%D9%83%D8%A9%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/hejaz-railway.html"
+  },
+  {
+   "id": "dadan",
+   "name": "دادان ومقابر الأسود",
+   "area": "موقع الخريبة، العلا",
+   "about": "تماثيل ملوك كُسرت أيديها عمدًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%A7%D8%AF%D8%A7%D9%86%20%D9%88%D9%85%D9%82%D8%A7%D8%A8%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%88%D8%AF%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/dadan.html",
+   "note": "بجولة محجوزة فقط. مركز الزوار يوميًا من 7:30 صباحًا إلى 3:30 عصرًا",
+   "geo": [
+    26.6471,
+    37.9161
+   ]
+  },
+  {
+   "id": "ikmah",
+   "name": "جبل عكمة",
+   "area": "نحو 5 كم شمال العلا",
+   "about": "واحة كاملة تكتب نذورها على الصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%B9%D9%83%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/jabal-ikmah.html",
+   "note": "ضمن جولة دادان المحجوزة"
+  },
+  {
+   "id": "oldtown",
+   "name": "البلدة القديمة",
+   "area": "الديرة، وسط العلا",
+   "about": "بيوت فوق الأزقة، وأهلها طلعوا منها قبل 40 سنة تقريبًا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%8A%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/old-town.html",
+   "note": "الدخول مجاني. أغلب المحلات تفتح بين 8 و9 صباحًا وتبقى إلى 11 مساءً",
+   "geo": [
+    26.617,
+    37.917
+   ]
+  },
+  {
+   "id": "castle",
+   "name": "قلعة موسى بن نصير",
+   "area": "فوق البلدة القديمة",
+   "about": "300 درجة، وماؤها من بئر في الصخر تحتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%84%D8%B9%D8%A9%20%D9%85%D9%88%D8%B3%D9%89%20%D8%A8%D9%86%20%D9%86%D8%B5%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/old-town.html"
+  },
+  {
+   "id": "tantora",
+   "name": "الطنطورة",
+   "area": "ساحة الدرب، البلدة القديمة",
+   "about": "حجر يقسم الماء بالدقيقة قبل الساعات",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B7%D9%86%D8%B7%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/tantora.html"
+  },
+  {
+   "id": "izam",
+   "name": "مسجد العظام",
+   "area": "البلدة القديمة، قرب القلعة",
+   "about": "قبلة قيل إنها رُسمت بالعظام",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AC%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B8%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/old-town.html"
+  },
+  {
+   "id": "oasis",
+   "name": "واحة العلا ومسارها",
+   "area": "بجانب البلدة القديمة",
+   "about": "المصيف القديم لأهل العلا",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%20%D9%88%D9%85%D8%B3%D8%A7%D8%B1%D9%87%D8%A7%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/aljadidah-oasis.html",
+   "note": "المسارات مفتوحة ليلًا ونهارًا والدخول مجاني"
+  },
+  {
+   "id": "jadidah",
+   "name": "حي الجديدة للفنون",
+   "area": "بين البلدة القديمة والواحة",
+   "about": "حي عادي صارت أرصفته لوحة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AD%D9%8A%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%84%D9%84%D9%81%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/aljadidah-oasis.html",
+   "note": "الدخول مجاني. المقاهي من الصباح، والمطاعم والمحلات غالبًا إلى منتصف الليل"
+  },
+  {
+   "id": "manshiyah",
+   "name": "المنشية ومحطة العلا",
+   "area": "مدينة العلا",
+   "about": "محطة قطار صارت سوق مزارعين",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D9%88%D9%85%D8%AD%D8%B7%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/hejaz-railway.html",
+   "note": "الساحة مفتوحة، والسوق مسائي ومواعيده تتغير مع الموسم",
+   "geo": [
+    26.6167,
+    37.9167
+   ]
+  },
+  {
+   "id": "elephant",
+   "name": "جبل الفيل",
+   "area": "شمال شرق البلدة القديمة بنحو 17 كم",
+   "about": "صخرة عمرها أقدم من الفيلة بكثير",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D8%A8%D9%84%20%D8%A7%D9%84%D9%81%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/elephant-rock.html",
+   "note": "يوميًا من 4 العصر إلى 12 منتصف الليل",
+   "geo": [
+    26.6892,
+    37.9816
+   ]
+  },
+  {
+   "id": "maraya",
+   "name": "مرايا",
+   "area": "وادي عشار",
+   "about": "مبنى فكرته الأولى أن لا يُبنى شيء",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D8%A7%D9%8A%D8%A7%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/maraya.html",
+   "note": "بتذكرة فعالية أو حجز مطعم"
+  },
+  {
+   "id": "ashar",
+   "name": "وادي عِشار",
+   "area": "وادٍ صخري في العلا",
+   "about": "الوادي اللي يحتاج اسمك على قائمة",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%B9%D9%90%D8%B4%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/maraya.html",
+   "note": "لأصحاب الحجوزات والتذاكر"
+  },
+  {
+   "id": "sharaan",
+   "name": "محمية شرعان",
+   "area": "شمال شرق الحِجر، 45 دقيقة من البلدة القديمة",
+   "about": "أرض تُركت ترتاح فتغيّر نباتها",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%AD%D9%85%D9%8A%D8%A9%20%D8%B4%D8%B1%D8%B9%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/desert-trips.html",
+   "note": "بجولة محجوزة، والجولات تتوقف في الصيف"
+  },
+  {
+   "id": "harrat",
+   "name": "مطل الحرة",
+   "area": "جبال غرب العلا، 30 دقيقة من البلدة القديمة",
+   "about": "تقف على بركان وتشوف وادي رمل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/harrat-viewpoint.html",
+   "note": "يوميًا من 2 الظهر إلى 10 مساءً"
+  },
+  {
+   "id": "gharameel",
+   "name": "الغراميل",
+   "area": "نحو 60 كم شمال العلا",
+   "about": "أعمدة صخر رقيقة وسماء بلا أنوار",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%BA%D8%B1%D8%A7%D9%85%D9%8A%D9%84%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/desert-trips.html"
+  },
+  {
+   "id": "wadi-alfann",
+   "name": "وادي الفن",
+   "area": "65 كم² من الأودية في محافظة العلا",
+   "about": "متحف لم يفتح بعد، وأعماله ستُحفر في الجبل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D9%81%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "rainbow",
+   "name": "قوس قزح",
+   "area": "نحو ساعة ونصف بالسيارة من مركز العلا",
+   "about": "جسر من حجر، وتحته بلورات تلمع",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%88%D8%B3%20%D9%82%D8%B2%D8%AD%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/desert-trips.html"
+  },
+  {
+   "id": "qurh",
+   "name": "قُرح (المابيات)",
+   "area": "نحو 20 كم جنوب العلا، قرب مغيرة",
+   "about": "ثاني مدن الحجاز بعد مكة، واليوم أطلال",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%8F%D8%B1%D8%AD%20%28%D8%A7%D9%84%D9%85%D8%A7%D8%A8%D9%8A%D8%A7%D8%AA%29%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "zuhayr",
+   "name": "نقش زهير",
+   "area": "على طريق الحج، قرب الحِجر",
+   "about": "رجل سمع خبر وفاة عمر فكتبه على الصخر",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%82%D8%B4%20%D8%B2%D9%87%D9%8A%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/landmarks.html"
+  },
+  {
+   "id": "harrat",
+   "name": "مطل الحرة",
+   "area": "جبال غرب العلا، 30 دقيقة من البلدة القديمة",
+   "about": "تقف على بركان وتشوف وادي رمل",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D9%84%20%D8%A7%D9%84%D8%AD%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/landmarks.html",
+   "note": "يوميًا من 2 الظهر إلى 10 مساءً"
+  },
+  {
+   "id": "turath-alula",
+   "name": "مطاعم ومطابخ تراث العلا (AlUla Heritage Restaurants & Kitchens)",
+   "area": "دوار القلعة، الحميدية",
+   "about": "الجريش والقرصان والمرقوق على أصولها، ومعها لحم مشوي تختار له الرز: مندي أو بخاري أو شعبي أو بيشاوري. تجلس على السجاد أو على طاولة، والحساب 20 إلى 60 ريال للشخص حسب دليل غو آند ميو 2026.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AlUla%20Heritage%20Restaurants%20%26%20Kitchens%20%D9%85%D8%B7%D8%A7%D8%B9%D9%85%20%D9%88%D9%85%D8%B7%D8%A7%D8%A8%D8%AE%20%D8%AA%D8%B1%D8%A7%D8%AB%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "qasr-alula",
+   "name": "مطعم ومطبخ قصر العلا (AlUla Palace Restaurant)",
+   "area": "الصخيرات",
+   "about": "صالة شعبية تطلب فيها من الكاونتر وتأكل على سفرة ورق، ولها ركن جلسات أرضية. المندي أشهر ما فيها عند الزبائن، والدجاج كامل أو نص مع رز، والوجبة 40 إلى 60 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AlUla%20Palace%20Restaurant%20%26%20Kitchen%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "derwas",
+   "name": "ديرواس كورنر (Derwas Corner)",
+   "area": "الصخيرات",
+   "about": "مطعم حي بسيط، تختار من لوحة الأكل عند الباب وتطلب من الكاونتر. نص دجاجة مع رز بالهيل والحمص والزبيب، أو مسقعة، وتطلع بـ20 إلى 50 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Derwas%20Corner%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rais-fish",
+   "name": "الريس للأسماك (Al Rais Fish)",
+   "area": "الصخيرات",
+   "about": "تختار سمكتك من العرض بنوعها ووزنها، وتقول لهم مشوية أو مقلية. جرّب الربيان بالزبدة والثوم مع الباذنجان المبهر، والشخص 80 إلى 150 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Rais%20Fish%20AlUla%20%D8%A7%D9%84%D8%B1%D9%8A%D8%B3%20%D9%84%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D9%83",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tofareya",
+   "name": "طوفرية (Tofareya)",
+   "area": "البلدة القديمة، تحت القلعة",
+   "about": "بيت قروي صغير بغرفتين وطاولات فوق السطح تطل على النخيل. اطلب الكبسة ببرتقال العلا وبعدها أم علي، وهو حاصل على بيب غورماند من ميشلان للسعر المناسب، وخذ معك كاش لأن الدليل يقول إنه ما يقبل البطاقة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tofareya%20Old%20Town%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "joontos",
+   "name": "خونتوس (Joontos)",
+   "area": "فندق دار طنطورة، البلدة القديمة",
+   "about": "أكل سعودي حديث من الشيف جاومي بويغدنغولاس داخل فندق من بيوت طين مرممة، واسمه من كلمة إسبانية معناها «معًا». الفطور فيه يستاهل: خبز بيتي وبيض مغربي مع لبنة وزيت حار، والجلسة الخارجية تقابل الصخور.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Joontos%20Dar%20Tantora%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "maqha",
+   "name": "مقهى دار طنطورة (Maqha Cafe)",
+   "area": "سطح فندق دار طنطورة، البلدة القديمة",
+   "about": "قهوة وشاي على سطح بيت طين مرمم، والجلسة على سجاد منسوج وكنب. تشوف الواحة والجبال من كل الجهات، ويفتح يوميًا من 4 العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maqha%20Cafe%20Dar%20Tantora%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tomoor",
+   "name": "تمور العلا (Tomoor AlUla)",
+   "area": "الشارع الرئيسي في البلدة القديمة",
+   "about": "ثمانية أنواع من التمر مع القهوة السعودية، ومخبوزات وحلا من التمر نفسه. له جلسات خارجية مظللة، ويفتح يوميًا من 12 الظهر إلى 2 بعد منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tomoor%20AlUla%20%D8%AA%D9%85%D9%88%D8%B1%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "minzal",
+   "name": "منزال (Minzal Cafe)",
+   "area": "البلدة القديمة",
+   "about": "جيلاتو ببرتقال العلا وتمرها، ومعه قهوة مختصة وكيك. يفتح يوميًا من 4 العصر إلى منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Minzal%20Cafe%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "archi",
+   "name": "أركي كافيه (Archi Cafe)",
+   "area": "هنا، البلدة القديمة",
+   "about": "مقهى صغير لقهوة مختصة وساندوتشات طازجة وحلا. يفتح من 12 الظهر، فينفعك إذا وصلت البلدة قبل ما تفتح المحلات العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Archi%20Cafe%20AlUla%20Old%20Town",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "groovy",
+   "name": "غروفي (Groovy)",
+   "area": "البلدة القديمة",
+   "about": "بدأ في الرياض ثم جدة، وفتح فرع العلا في نحو سبتمبر 2025 بين بيوت الحجر. مشهور بالفرنش توست الثقيل، وعنده ساندوتش تركي بالمكدوس بـ22 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Groovy%20AlUla%20Old%20Town",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "seventies",
+   "name": "مقهى السبعينات (70's Cafe)",
+   "area": "البلدة القديمة",
+   "about": "أثاث وأغراض من القرن الماضي، والشاي ينصب لك من أباريق على طراز السبعينات. يفتح يوميًا من 4 العصر إلى منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=70%27s%20Cafe%20AlUla%20Old%20Town",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fresh-house",
+   "name": "فرش هاوس (Fresh House)",
+   "area": "البلدة القديمة",
+   "about": "صحون بوكي وكاري هندي ولفائف مكسيكية، وسعراتها مكتوبة. ينفع لمن تعب من الرز واللحم، ويفتح يوميًا من 4 العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fresh%20House%20AlUla%20Old%20Town",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "entrecote",
+   "name": "أونتركوت كافيه دو باري (Entrecôte Café de Paris)",
+   "area": "البلدة القديمة",
+   "about": "صحن واحد ما يتغير: سلطة خضراء ثم ستيك مع بطاطس وصلصة زبدة تجي وصفتها من جنيف. المطعم الأصلي هناك من 1930، وهنا يفتح يوميًا من 4 العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Entrecote%20Cafe%20de%20Paris%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "villa-fayrouz",
+   "name": "فيلا فيروز (Villa Fayrouz)",
+   "area": "البلدة القديمة",
+   "about": "مطبخ لبناني بجلسة خارجية: تبولة ومتبل وورق عنب وعرايس لحم بـ60 ريال. الختام كنافة جبن أو عثملية، ويفتح يوميًا من 4 العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Villa%20Fayrouz%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "saad",
+   "name": "مقهى سعد في مكتبة العلا العامة (SAAD Cafe)",
+   "area": "حي الجديدة للفنون",
+   "about": "مقهى داخل مبنى المكتبة العامة بعد ترميمه، تجي بكتابك وتقعد. كل قهوة معها حبة حلا، ويفتح من الأربعاء إلى الأحد من 4 العصر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SAAD%20Cafe%20AlUla%20Public%20Library",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "lion",
+   "name": "ذا ليون كافيه (The Lion Cafe)",
+   "area": "حي الجديدة للفنون",
+   "about": "قهوة وحلا ووجبات خفيفة، وجلسته الخارجية تقابل الجبال. يفتح يوميًا من 12 الظهر إلى منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=The%20Lion%20Cafe%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "fish-face",
+   "name": "فيش فيس (Fish Face)",
+   "area": "حي الجديدة للفنون",
+   "about": "سوشي وصحون بوكي وتاكو ربيان بـ20 ريال، أخف شي تلقاه وسط المشاوي، وقدامك الجبل. يفتح الظهر ثم من 5 العصر إلى 1 بعد منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Fish%20Face%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "shrimp-nation",
+   "name": "شرمب نيشن (Shrimp Nation)",
+   "area": "حي الجديدة للفنون",
+   "about": "ربيان وبحريات مسلوقة على طريقة لويزيانا بنكهات شرقية، وتأكلها بيدك. يفتح يوميًا من 12 الظهر إلى منتصف الليل بدون حجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Shrimp%20Nation%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "somewhere",
+   "name": "ساموير (Somewhere)",
+   "area": "طرف الواحة",
+   "about": "طاولات تحت النخل في مزرعة على طرف الواحة، ورز بالشمندر وتبولة بالكيل. دخل دليل ميشلان لأول مرة في 2026، ويوقف في رمضان حسب صفحته الرسمية.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Somewhere%20restaurant%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "pink-camel",
+   "name": "بينك كاميل (Pink Camel Pastry Boutique)",
+   "area": "طرف الواحة",
+   "about": "كرواسون يخبز في المكان وماكرون، وبيض مسلوق على لبنة حارة وزعتر، وعصير برتقال طازج. يطل على مزارع الواحة، وهو للفطور والغداء: من 8 الصباح إلى 4 العصر ويقفل الأحد.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pink%20Camel%20Pastry%20Boutique%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "daimumah",
+   "name": "مطعم ديمومة (Daimumah / Wild Flower)",
+   "area": "ديمومة، المدخل الغربي للواحة",
+   "about": "جلسة خشبية مظللة بين أشجار الحمضيات، والأكل من خضار الواحة ومزارعها. موسمي: صحيفة سبق ذكرت أن ديمومة تعود في 31 ديسمبر 2026 إلى يوليو 2027، والدخول للموقع بتذكرة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Daimumah%20AlUla%20%D8%AF%D9%8A%D9%85%D9%88%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "manshiyah-market",
+   "name": "سوق المزارعين في المنشية",
+   "area": "ساحة المنشية",
+   "about": "أهل المزارع يبيعون برتقالهم وتمرهم ودبسهم، ومعها مربى وأكل بيوت وشغل يد. يفتح يوميًا من 5 العصر إلى 11 الليل والدخول مجاني، وموسم الحمضيات الجاي من 1 إلى 15 يناير 2027.",
+   "map": "https://www.google.com/maps/search/?api=1&query=AlManshiyah%20Farmers%20Market%20%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "siyal",
+   "name": "مقهى سيال (Siyal Cafe)",
+   "area": "ساحة المنشية",
+   "about": "كشك تاخذ منه قهوة سعودية وشاي وبان كيك وتكمل لفتك في السوق. يفتح يوميًا من 5 العصر إلى 11 الليل، نفس وقت السوق.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Siyal%20Cafe%20AlManshiyah%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dates-auction",
+   "name": "مزاد تمور العلا في قرية الفرسان",
+   "area": "قرية الفرسان",
+   "about": "مزاد حقيقي بين المزارعين والتجار، وفيه بيع مباشر: برني ومجدول وحلوة حمراء وعنبرة. يقوم في الخريف فقط، وموسم 2026 مشى في نهايات الأسابيع من سبتمبر إلى 15 نوفمبر.",
+   "map": "https://www.google.com/maps/search/?api=1&query=%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86%20%D8%A7%D9%84%D8%B9%D9%84%D8%A7%20AlFursan%20Village%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "dadan-market",
+   "name": "سوق المزارعين في مركز دادان لفنون الطهي",
+   "area": "واحة العلا",
+   "about": "مركز على فكرة الأكل البطيء، يجيب صغار المزارعين والحرفيين يبيعون لك مباشرة. موسمي: في موسم الحمضيات في يناير 2026 كان يفتح من 12 الظهر إلى 7 مساءً مع تذوق وأنشطة للعيال، فراجع مواعيد هذا الموسم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Dadan%20Culinary%20Arts%20Centre%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tarah",
+   "name": "مزرعة تراح (Tarah)",
+   "area": "وادي الصدر",
+   "about": "بيت زجاجي وسط مزرعة نخل، يستقبلك أهله بقهوة وتمر وسلة فاكهة. الأكل للنزلاء بالطلب: فطور بيتي تحت أشجار المانجو أو عند مطل الجبل، وشوي في الحديقة بالليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tarah%20AlUla%20Farmhouse",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "saffron",
+   "name": "سافرون (Saffron)",
+   "area": "منتجع بانيان تري، وادي عشار",
+   "about": "مطبخ تايلندي بطباخين تايلنديين: توم يم وكاري أحمر وباد تاي. عشاء فقط، وبحجز مسبق تعرضه عند بوابة الوادي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Saffron%20Banyan%20Tree%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "tama",
+   "name": "تاما (Tama)",
+   "area": "منتجع هابيتاس، وادي عشار",
+   "about": "محمرة بالكينوا والتين، وريب آي بالمورينقا (البان)، وأم علي في الختام، والخضار من مزارع العلا. تجلس جنب المسبح والوادي قدامك، وهو من مختارات ميشلان، والدخول بحجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Tama%20Our%20Habitas%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "ashar-deck",
+   "name": "عشار ديك (Ashar Deck)",
+   "area": "منتجع هابيتاس، وادي عشار",
+   "about": "جلسة مفتوحة فوق المسبح في حضن الوادي، عصيرات وشاي وقهوة وألعاب طاولة. تفتح من 7 الصباح إلى منتصف الليل، ولازم حجز لمن هو من برا المنتجع.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Ashar%20Deck%20Our%20Habitas%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "caravan",
+   "name": "عربات كارافان (Caravan Food Trucks)",
+   "area": "كارافان من هابيتاس، وادي عشار",
+   "about": "ثلاث عربات في الصحراء: بيتزا تختار إضافاتها من عربة قديمة مكسوة بالمرايا، وآيسكريم، وقهوة وعصير. خيار أخف على الجيب داخل وادي عشار، بس الدخول بحجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Caravan%20by%20Habitas%20AlUla%20food%20trucks",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "maraya-social",
+   "name": "مرايا سوشال (Maraya Social)",
+   "area": "سطح مبنى مرايا، وادي عشار",
+   "about": "تتعشى فوق مبنى المرايا: سلمون بحمضيات العلا، وكريم بروليه ببرتقالها بـ90 ريال. موسمي يقفل من يونيو إلى منتصف سبتمبر حسب غو آند ميو 2026، وما له صفحة حالية في موقع العلا الرسمي، فاحجز وتأكد قبل ما تطلع له.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Maraya%20Social%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "nasim-hegra",
+   "name": "نسيم الحِجر (Nasim Hegra)",
+   "area": "فندق شيدي الحجر",
+   "about": "مطعم شامي جديد في 2026، فيه عرايس لحم وصيادية وكبة لوبستر، والحلا كيك دافي بتمر برني من العلا. له جلسة فوق السطح تطل على الحِجر، والسعر عالي.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Nasim%20Hegra%20The%20Chedi%20Hegra",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "prima-classe",
+   "name": "بريما كلاسي (Prima Classe)",
+   "area": "فندق شيدي الحجر",
+   "about": "تأكل داخل ورشة صيانة قديمة لقطار الحجاز، والقضبان وقاطرة قديمة باقية على أرضها. المطبخ متوسطي راقٍ والأطباق الرئيسية من 215 ريال، والحجز لازم.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Prima%20Classe%20The%20Chedi%20Hegra",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "almahatta",
+   "name": "لاونج المحطة (Al Mahatta Lounge)",
+   "area": "فندق شيدي الحجر",
+   "about": "قهوة ومعجنات وحلا جنب محطة القطار القديمة، بلا حجز. شاي العصر من 3:30 إلى 6، ويقفل 10 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Al%20Mahatta%20Lounge%20The%20Chedi%20Hegra",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "pizza-ioi",
+   "name": "بيتزا بار (Pizza Bar IOI)",
+   "area": "مطل الحرة، حرة عويرض",
+   "about": "بيتزا على الحطب ومعكرونة يدوية فوق الحرة، والوادي كله تحتك. المطل يفتح من 2 الظهر إلى 10 الليل، والهواء فوق بارد فخذ جاكيت، والموقع الرسمي ما يذكر ساعات المطعم فتأكد قبل الطلعة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Pizza%20Bar%20IOI%20Harrat%20Viewpoint%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "salt",
+   "name": "سولت عند جبل الفيل (SALT)",
+   "area": "جبل الفيل",
+   "about": "عربة برقر وبطاطا حلوة وآيسكريم قدام جبل الفيل، والجلسة كنب دائري محفور في الرمل. تعال قبل الغروب، يفتح يوميًا من 4 العصر بدون حجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=SALT%20Elephant%20Rock%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "charcood",
+   "name": "تشاركود (Charcood)",
+   "area": "فندق كلاود 7 ريزيدنس",
+   "about": "قطع لحم على الفحم جنب المسبح، والقائمة من توقيع شيف خونتوس نفسه. فطور وعشاء، وآخر طلب 11 الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Charcood%20Cloud7%20Residence%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "offroad",
+   "name": "أوف رود كافيه (Off-Road Cafe)",
+   "area": "فندق كلاود 7 ريزيدنس",
+   "about": "بلياردو وسهام وفرفيرة وشاشة كبيرة للمباريات، ومعها وجبات خفيفة وتراس. مكان الشباب والعيال إذا شبعوا من الآثار، ويفتح إلى منتصف الليل.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Off-Road%20Cafe%20Cloud7%20Residence%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "la-palma",
+   "name": "لا بالما (La Palma)",
+   "area": "منتجع شادن",
+   "about": "بوفيه وقائمة طويلة فيها مزة ومشاوي وبيتزا وبرقر، والجلسة بين الصخور. يستقبل من هم خارج المنتجع بدون حجز، وصحن المزة المشكلة بـ50 ريال.",
+   "map": "https://www.google.com/maps/search/?api=1&query=La%20Palma%20Shaden%20Resort%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "rock-cafe",
+   "name": "روك كافيه (Rock Cafe)",
+   "area": "منتجع شادن",
+   "about": "في الشتاء قهوة سعودية وشاي حول شبّة النار تحت النجوم. يفتح من 6 مساءً إلى 11:30 الليل، والدخول بدون حجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Rock%20Cafe%20Shaden%20Resort%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "iyala",
+   "name": "إيالا (IYALA)",
+   "area": "منتجع سهاري العلا",
+   "about": "بوفيه فطور وعشاء، والغداء سلطات وساندوتشات من القائمة. ينفع للعائلة اللي تسكن قريب منه وتبي وجبة بدون حجز.",
+   "map": "https://www.google.com/maps/search/?api=1&query=IYALA%20Restaurant%20Sahary%20AlUla%20Resort",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  },
+  {
+   "id": "harrat-rest",
+   "name": "حرة (Harrat)",
+   "area": "منتجع بانيان تري، وادي عشار",
+   "about": "مزة ومشاوي وبحريات في جلسة مفتوحة، مفروشة بسجاد يدوي وفخار محلي، والصخر حولك. من مختارات ميشلان، والزائر من برا الوادي لازم يحجز ويوري الحجز عند البوابة.",
+   "map": "https://www.google.com/maps/search/?api=1&query=Harrat%20Banyan%20Tree%20AlUla",
+   "page": "https://alula.naifalduraywish.com/eat.html"
+  }
+ ]
+}
