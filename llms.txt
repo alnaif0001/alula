@@ -52,7 +52,7 @@
 - [المسارات](https://alula.naifalduraywish.com/routes.html): خمس جولات جاهزة
 - [الجديد والفعاليات](https://alula.naifalduraywish.com/new.html): وش شغّال ووش جاي
 - [المجتمع](https://alula.naifalduraywish.com/society.html): رواة ومدرسة ونادٍ
-- [صُنع في العلا](https://alula.naifalduraywish.com/products.html): 16 منتجًا ووين تلقاها
+- [صُنع في العلا](https://alula.naifalduraywish.com/products.html): 18 منتجًا ووين تلقاها
 - [قبل ما تجي](https://alula.naifalduraywish.com/before.html): التذاكر والطريق والبرد
 - [رحلتك](https://alula.naifalduraywish.com/trip.html): خطة على مزاجك
 - [الجولة](https://alula.naifalduraywish.com/tour.html): أرض العلا مجسّمة
